@@ -1,0 +1,9 @@
+# 公众号文章URL列表示例
+# 每行一个URL，#开头为注释行
+# 使用方式: python wechat_media_downloader.py -f urls_example.txt
+
+https://mp.weixin.qq.com/s/wNMtWYBJES4eqUsHmLVRPw
+https://mp.weixin.qq.com/s/IoVrirR_ANtUWsi_HAK8aA
+
+# 注释行会被忽略
+# https://mp.weixin.qq.com/s/xxxxx
